@@ -4,560 +4,268 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Krishna Karthik Kotamraju — Software Engineer</title>
-  <meta name="description" content="Software engineer and USC computer science graduate student building agentic AI, full-stack products, and developer infrastructure.">
-  <meta name="theme-color" content="#090b10">
+  <meta name="description" content="Krishna Karthik Kotamraju is a software engineer and USC computer science graduate student working on backend systems and applied AI.">
+  <meta name="theme-color" content="#f5f1e8">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://krishnakarthik.dev/">
   <meta property="og:title" content="Krishna Karthik Kotamraju — Software Engineer">
-  <meta property="og:description" content="Software engineer and USC computer science graduate student building agentic AI and full-stack systems.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Krishna Karthik Kotamraju — Software Engineer">
-  <meta name="twitter:description" content="Software engineer and USC computer science graduate student building agentic AI and full-stack systems.">
-  <style>
-    :root {
-      --bg: #090b10;
-      --surface: #11151d;
-      --surface-soft: #0d1118;
-      --text: #f3f5f8;
-      --muted: #a0a9b8;
-      --line: rgba(255, 255, 255, 0.09);
-      --violet: #a78bfa;
-      --cyan: #67e8f9;
-      --green: #86efac;
-      --max: 1160px;
-      --radius: 22px;
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 96px; }
-
-    body {
-      margin: 0;
-      color: var(--text);
-      background:
-        radial-gradient(circle at 14% -8%, rgba(124, 58, 237, 0.2), transparent 31rem),
-        radial-gradient(circle at 88% 6%, rgba(8, 145, 178, 0.12), transparent 26rem),
-        var(--bg);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.6;
-    }
-
-    a { color: inherit; text-decoration: none; }
-    .container { width: min(var(--max), calc(100% - 36px)); margin-inline: auto; }
-
-    .skip-link {
-      position: fixed;
-      top: -80px;
-      left: 16px;
-      z-index: 100;
-      padding: 10px 14px;
-      border-radius: 10px;
-      background: var(--text);
-      color: var(--bg);
-      font-weight: 700;
-    }
-
-    .skip-link:focus { top: 12px; }
-
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      border-bottom: 1px solid var(--line);
-      background: rgba(9, 11, 16, 0.82);
-      backdrop-filter: blur(18px);
-    }
-
-    .topbar-inner {
-      min-height: 70px;
-      display: flex;
-      align-items: center;
-      gap: 20px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 11px;
-      font-size: 0.94rem;
-      font-weight: 800;
-      letter-spacing: -0.01em;
-      white-space: nowrap;
-    }
-
-    .brand-mark {
-      width: 38px;
-      height: 38px;
-      display: grid;
-      place-items: center;
-      border: 1px solid rgba(167, 139, 250, 0.35);
-      border-radius: 12px;
-      background: linear-gradient(145deg, rgba(167, 139, 250, 0.2), rgba(103, 232, 249, 0.1));
-      color: white;
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      gap: 4px;
-      margin-left: auto;
-    }
-
-    .nav a {
-      padding: 8px 10px;
-      border-radius: 999px;
-      color: var(--muted);
-      font-size: 0.86rem;
-    }
-
-    .nav a:hover,
-    .nav a:focus-visible { color: white; background: rgba(255, 255, 255, 0.05); outline: none; }
-
-    .social-links {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex: none;
-    }
-
-    .social-links a {
-      padding: 8px 11px;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.035);
-      font-size: 0.8rem;
-      font-weight: 700;
-    }
-
-    .social-links a:hover,
-    .social-links a:focus-visible {
-      border-color: rgba(103, 232, 249, 0.4);
-      background: rgba(103, 232, 249, 0.08);
-      outline: none;
-    }
-
-    .hero { padding: clamp(72px, 10vw, 122px) 0 50px; }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.45fr) minmax(280px, 0.55fr);
-      gap: 26px;
-      align-items: end;
-    }
-
-    h1 {
-      max-width: 13ch;
-      margin: 0;
-      font-size: clamp(3rem, 7.4vw, 6.2rem);
-      line-height: 0.96;
-      letter-spacing: -0.065em;
-    }
-
-    h1 span {
-      background: linear-gradient(120deg, #fff 18%, #c4b5fd 58%, #67e8f9);
-      background-clip: text;
-      -webkit-background-clip: text;
-      color: transparent;
-    }
-
-    .hero-copy {
-      max-width: 62ch;
-      margin: 26px 0 0;
-      color: #c1c8d3;
-      font-size: clamp(1rem, 1.7vw, 1.14rem);
-    }
-
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
-
-    .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 44px;
-      padding: 10px 16px;
-      border: 1px solid var(--line);
-      border-radius: 13px;
-      background: rgba(255, 255, 255, 0.04);
-      font-size: 0.9rem;
-      font-weight: 750;
-      transition: transform 160ms ease, background 160ms ease;
-    }
-
-    .button.primary {
-      border-color: rgba(167, 139, 250, 0.35);
-      background: linear-gradient(135deg, rgba(124, 58, 237, 0.34), rgba(8, 145, 178, 0.2));
-    }
-
-    .button:hover,
-    .button:focus-visible { transform: translateY(-2px); background-color: rgba(255, 255, 255, 0.08); outline: none; }
-
-    .hero-facts {
-      display: grid;
-      gap: 1px;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      background: var(--line);
-    }
-
-    .fact { padding: 20px; background: rgba(13, 17, 24, 0.96); }
-    .fact strong { display: block; font-size: 1.12rem; letter-spacing: -0.02em; }
-    .fact span { display: block; margin-top: 3px; color: var(--muted); font-size: 0.84rem; }
-
-    section { padding: 54px 0; }
-
-    .section-heading {
-      margin-bottom: 30px;
-    }
-
-    h2 {
-      margin: 0;
-      font-size: clamp(2.6rem, 6vw, 4.75rem);
-      line-height: 0.98;
-      letter-spacing: -0.055em;
-    }
-
-    .grid { display: grid; gap: 16px; }
-    .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-
-    .card {
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      background:
-        linear-gradient(145deg, rgba(255, 255, 255, 0.035), transparent 55%),
-        rgba(17, 21, 29, 0.86);
-    }
-
-    .experience-card,
-    .project-card,
-    .honor-card { padding: 24px; }
-
-    .card-top { display: flex; justify-content: space-between; gap: 18px; align-items: start; }
-    .card h3 { margin: 0; font-size: 1.08rem; line-height: 1.35; letter-spacing: -0.015em; }
-    .meta { margin-top: 4px; color: var(--muted); font-size: 0.84rem; }
-    .date { color: #d8ccff; font-size: 0.78rem; font-weight: 750; white-space: nowrap; }
-    .card p { margin: 16px 0 0; color: #c4cbd6; font-size: 0.92rem; }
-
-    .tag-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 18px; }
-    .tag {
-      padding: 6px 9px;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      color: #d7dde6;
-      background: rgba(255, 255, 255, 0.025);
-      font-size: 0.75rem;
-    }
-
-    .project-card { min-height: 355px; display: flex; flex-direction: column; }
-    .project-card .project-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 22px; }
-    .project-links a { color: var(--cyan); font-size: 0.84rem; font-weight: 800; }
-    .project-links a:hover, .project-links a:focus-visible { text-decoration: underline; text-underline-offset: 4px; outline: none; }
-
-    .honor-card { min-height: 230px; display: flex; flex-direction: column; }
-    .honor-card .project-links { margin-top: auto; padding-top: 18px; display: flex; gap: 12px; }
-
-    .education {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1px;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      background: var(--line);
-    }
-
-    .education-item { padding: 25px; background: var(--surface-soft); }
-    .education-item h3 { margin: 0; font-size: 1.04rem; }
-    .education-item .degree { margin: 5px 0 0; color: #c4cbd6; font-size: 0.9rem; }
-    .education-item .coursework { margin: 16px 0 0; color: var(--muted); font-size: 0.84rem; }
-
-    .skills-card { padding: 25px; }
-    .skill-group + .skill-group { margin-top: 21px; }
-    .skill-label { color: var(--muted); font-size: 0.73rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
-    .skill-group .tag-row { margin-top: 9px; }
-
-    .cert {
-      margin-top: 16px;
-      padding: 20px 22px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-    }
-
-    .cert strong { display: block; }
-    .cert span { color: var(--muted); font-size: 0.84rem; }
-    .cert a { color: var(--cyan); font-size: 0.84rem; font-weight: 800; }
-
-    .contact-panel {
-      padding: clamp(28px, 5vw, 48px);
-      display: flex;
-      justify-content: space-between;
-      gap: 28px;
-      align-items: center;
-      background:
-        radial-gradient(circle at 85% 20%, rgba(103, 232, 249, 0.12), transparent 18rem),
-        linear-gradient(135deg, rgba(124, 58, 237, 0.16), rgba(17, 21, 29, 0.92));
-    }
-
-    .contact-panel h2 { max-width: 14ch; }
-    .contact-actions { display: flex; flex-wrap: wrap; gap: 9px; justify-content: flex-end; }
-
-    footer { padding: 18px 0 38px; color: var(--muted); font-size: 0.8rem; }
-    .footer-row { padding-top: 18px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; }
-
-    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 600ms ease, transform 600ms ease; }
-    .reveal.visible { opacity: 1; transform: none; }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .reveal { opacity: 1; transform: none; transition: none; }
-    }
-
-    @media (max-width: 980px) {
-      .nav { display: none; }
-      .hero-grid { grid-template-columns: 1fr; }
-      .hero-facts { grid-template-columns: repeat(3, 1fr); }
-      .grid.three { grid-template-columns: 1fr; }
-      .project-card, .honor-card { min-height: 0; }
-    }
-
-    @media (max-width: 700px) {
-      .container { width: min(100% - 24px, var(--max)); }
-      .topbar-inner { min-height: 64px; gap: 9px; }
-      .brand { gap: 0; }
-      .brand-name { display: none; }
-      .brand-mark { width: 36px; height: 36px; }
-      .social-links { margin-left: auto; gap: 4px; }
-      .social-links a { padding: 7px 8px; font-size: 0.72rem; }
-      .hero { padding-top: 64px; }
-      .hero-facts, .grid.two, .education { grid-template-columns: 1fr; }
-      .contact-panel { align-items: flex-start; flex-direction: column; }
-      .contact-actions { justify-content: flex-start; }
-      .footer-row { flex-direction: column; }
-    }
-  </style>
+  <meta property="og:description" content="Backend systems, applied AI, and developer infrastructure.">
+  <meta property="og:image" content="https://krishnakarthik.dev/assets/portrait.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#content">Skip to content</a>
 
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a class="brand" href="#home" aria-label="Krishna Karthik Kotamraju, home">
-        <span class="brand-mark">KK</span>
-        <span class="brand-name">Krishna Karthik Kotamraju</span>
-      </a>
+  <main id="content">
+    <div class="intro-column">
+      <header class="profile">
+        <img class="portrait" src="assets/portrait.png" width="152" height="152" alt="Portrait of Krishna Karthik Kotamraju">
+        <div>
+          <h1>Krishna Karthik Kotamraju</h1>
+          <p class="tagline">Software engineer in Los Angeles · <time id="la-time">Pacific time</time></p>
+        </div>
+      </header>
 
-      <nav class="nav" aria-label="Primary navigation">
-        <a href="#experience">Experience</a>
+      <div class="introduction">
+        <p>
+          I build backend systems and applied-AI products. Before starting my
+          MS in Computer Science at USC, I worked at Brane Enterprises on
+          enterprise AI, fintech infrastructure, and software modernization.
+        </p>
+        <p>
+          Recently, I built <a href="#mara">MARA</a>, a multi-agent research
+          platform, along with developer tools and real-time collaborative
+          applications.
+        </p>
+      </div>
+
+      <div class="contact-line">
+        <a href="mailto:kotamraj@usc.edu">kotamraj@usc.edu</a>
+        <button id="copy-email" type="button" data-email="kotamraj@usc.edu">copy</button>
+      </div>
+
+      <div class="external-links" aria-label="Profile links">
+        <a href="https://github.com/karthik05k9" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/kkrishnakarthik/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="assets/krishna-karthik-kotamraju-resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a>
+      </div>
+
+      <nav class="section-nav" aria-label="Page sections">
+        <a href="#work">Work</a>
         <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
+        <a href="#school">School</a>
         <a href="#skills">Skills</a>
       </nav>
-
-      <div class="social-links" aria-label="Contact links">
-        <a href="mailto:kotamraj@usc.edu">Email</a>
-        <a href="https://www.linkedin.com/in/kkrishnakarthik" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://github.com/karthik05k9" target="_blank" rel="noopener noreferrer">GitHub</a>
-      </div>
     </div>
-  </header>
 
-  <main id="main">
-    <section class="hero container reveal" id="home">
-      <div class="hero-grid">
+    <section id="work" class="content-section intro-column">
+      <h2>Work</h2>
+
+      <article class="timeline-entry">
+        <p class="when">May 2026 – Aug 2026</p>
         <div>
-          <h1><span>Krishna Karthik Kotamraju</span></h1>
-          <p class="hero-copy">
-            Software engineer and USC computer science graduate student building agentic AI and full-stack systems. Previously shipped enterprise AI, fintech, and modernization projects at Brane Enterprises.
+          <h3>Graduate Teaching Assistant, Database Systems</h3>
+          <p class="place">University of Southern California · Los Angeles, CA</p>
+          <p>
+            I supported more than 100 students with SQL, relational design, and
+            database architecture, and cut grading time by 40% across more than
+            300 submissions using Python validation scripts.
           </p>
-          <div class="hero-actions">
-            <a class="button primary" href="#projects">Explore selected work</a>
-            <a class="button" href="mailto:kotamraj@usc.edu">Start a conversation</a>
-          </div>
         </div>
+      </article>
 
-        <aside class="hero-facts" aria-label="At a glance">
-          <div class="fact"><strong>2.5+ years</strong><span>Industry experience</span></div>
-          <div class="fact"><strong>M.S. CS · 3.7</strong><span>University of Southern California</span></div>
-          <div class="fact"><strong>AWS certified</strong><span>Solutions Architect — Associate</span></div>
-        </aside>
-      </div>
-    </section>
-
-    <section class="container reveal" id="experience">
-      <div class="section-heading">
-        <h2>Experience</h2>
-      </div>
-
-      <div class="grid two">
-        <article class="card experience-card">
-          <div class="card-top">
-            <div>
-              <h3>Teaching Assistant — Database Systems</h3>
-              <div class="meta">University of Southern California · Los Angeles, CA</div>
-            </div>
-            <div class="date">May 2026 — Present</div>
-          </div>
-          <p>Support 100 graduate students with SQL, relational design, and database architecture, while grading assignments and exams with detailed written feedback.</p>
-          <div class="tag-row"><span class="tag">SQL</span><span class="tag">Relational Design</span><span class="tag">Database Architecture</span></div>
-        </article>
-
-        <article class="card experience-card">
-          <div class="card-top">
-            <div>
-              <h3>Software Development Engineer I</h3>
-              <div class="meta">Brane Enterprises · Hyderabad, India</div>
-            </div>
-            <div class="date">Jan 2023 — Aug 2025</div>
-          </div>
-          <p>Built an enterprise AI agent that cut internal status meetings by 50%. Led an eight-person team delivering a $250K fintech onboarding microservice on AWS EKS, and contributed Python and JavaScript tooling to a company-wide COBOL-to-Java modernization initiative.</p>
-          <div class="tag-row"><span class="tag">LangGraph</span><span class="tag">FastAPI</span><span class="tag">FAISS</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">AWS EKS</span></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="container reveal" id="projects">
-      <div class="section-heading">
-        <h2>Projects</h2>
-      </div>
-
-      <div class="grid three">
-        <article class="card project-card">
-          <div class="card-top">
-            <div><h3>MARA</h3><div class="meta">Multi-Agent Research Intelligence Platform</div></div>
-            <div class="date">July 2026</div>
-          </div>
-          <p>A full-stack RAG platform retrieving in real time from 5+ sources, including arXiv, IEEE Xplore, GitHub, and Hugging Face. Six specialized agents coordinate through a modular architecture with MCP and interchangeable Gemini, OpenAI, and Claude providers.</p>
-          <div class="tag-row"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">RAG</span><span class="tag">MCP</span></div>
-          <div class="project-links"><a href="https://github.com/karthik05k9/MARA-Multi-Agent-Research-Intelligence-Platform" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
-        </article>
-
-        <article class="card project-card">
-          <div class="card-top">
-            <div><h3>MockPad</h3><div class="meta">Shared Code Editor</div></div>
-            <div class="date">May 2026</div>
-          </div>
-          <p>A real-time collaborative editor built around Yjs CRDTs and a custom WebSocket layer for 50+ simultaneous clients. OpenAI Whisper feeds a three-timeline event-sourced log of code, audio, and captions for full session replay.</p>
-          <div class="tag-row"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Yjs</span><span class="tag">MongoDB</span></div>
-          <div class="project-links">
-            <a href="https://mockpad-kappa.vercel.app/" target="_blank" rel="noopener noreferrer">Live site ↗</a>
-            <a href="https://github.com/RDX-Rajat-Savdekar/mockpad" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          </div>
-        </article>
-
-        <article class="card project-card">
-          <div class="card-top">
-            <div><h3>DevStack</h3><div class="meta">Open Source Developer Infrastructure Platform</div></div>
-            <div class="date">March 2026</div>
-          </div>
-          <p>A self-hostable platform for feature flags, workflow orchestration, observability, authentication, analytics, and error tracking. Its event-sourced PostgreSQL engine resumes safely from history, with sub-5ms Redis flag evaluation secured by JWT/RS256 and RBAC.</p>
-          <div class="tag-row"><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span></div>
-          <div class="project-links"><a href="https://github.com/RDX-Rajat-Savdekar/DevStack" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="container reveal" id="honors">
-      <div class="section-heading">
-        <h2>Honors &amp; Open Source</h2>
-      </div>
-
-      <div class="grid three">
-        <article class="card honor-card">
-          <h3>Celestia — Meta Quest VR Stargazing</h3>
-          <div class="meta">RealityShift USC</div>
-          <p>VR astronomy explorer grounding an LLM with real-time orbital data across 10,000+ celestial bodies while sustaining 90 FPS for 6DoF planetary models.</p>
-          <div class="project-links"><a href="https://www.youtube.com/watch?v=D05QMqR-XI0&t=12s" target="_blank" rel="noopener noreferrer">Demo ↗</a><a href="https://github.com/RDX-Rajat-Savdekar/VR-Celestia/tree/main" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
-        </article>
-        <article class="card honor-card">
-          <h3>Stitch — Autonomous CI Repair Agent</h3>
-          <div class="meta">OpenAI Build Week 2026</div>
-          <p>A webhook-triggered agent that reads failing GitHub Actions logs, diagnoses root causes, and opens validated fix pull requests under branch-aware trust rules.</p>
-          <div class="project-links"><a href="https://github.com/RDX-Rajat-Savdekar/openai_build_week" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
-        </article>
-        <article class="card honor-card">
-          <h3>EmojiCode — Comment-Native Cipher Game</h3>
-          <div class="meta">Reddit & Phaser “Games with a Hook” Hackathon</div>
-          <p>A Reddit Devvit game with Levenshtein fuzzy matching, a fail-closed moderation classifier, and Redis-backed leaderboards.</p>
-          <div class="project-links"><a href="https://github.com/Khushalsarode/EmojiCode" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="container reveal" id="education">
-      <div class="section-heading">
-        <h2>Education</h2>
-      </div>
-
-      <div class="education">
-        <article class="education-item">
-          <div class="card-top"><h3>University of Southern California</h3><div class="date">Jan 2026 — Dec 2027</div></div>
-          <p class="degree">M.S. Computer Science · Los Angeles, CA · GPA 3.7</p>
-          <p class="coursework">Coursework: Analysis of Algorithms, Information Retrieval</p>
-        </article>
-        <article class="education-item">
-          <div class="card-top"><h3>Jawaharlal Nehru Technological University</h3><div class="date">Aug 2019 — May 2023</div></div>
-          <p class="degree">B.Tech. Computer Science and Engineering · Hyderabad, India · GPA 3.6</p>
-          <p class="coursework">Coursework: Computer Networks, Data Structures, Software Engineering, Deep Learning</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="container reveal" id="skills">
-      <div class="section-heading">
-        <h2>Skills</h2>
-      </div>
-
-      <div class="card skills-card">
-        <div class="skill-group"><div class="skill-label">Programming</div><div class="tag-row"><span class="tag">Java</span><span class="tag">Python</span><span class="tag">C++</span><span class="tag">C#</span><span class="tag">TypeScript / JavaScript</span><span class="tag">HTML / CSS</span><span class="tag">SQL</span></div></div>
-        <div class="skill-group"><div class="skill-label">AI / ML</div><div class="tag-row"><span class="tag">LangGraph</span><span class="tag">RAG</span><span class="tag">PyTorch</span><span class="tag">Hugging Face</span><span class="tag">FAISS</span><span class="tag">MCP</span></div></div>
-        <div class="skill-group"><div class="skill-label">Frameworks</div><div class="tag-row"><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">FastAPI</span><span class="tag">GraphQL</span></div></div>
-        <div class="skill-group"><div class="skill-label">Data & Infrastructure</div><div class="tag-row"><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">Oracle DB</span><span class="tag">MongoDB</span><span class="tag">DynamoDB</span><span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">Linux</span><span class="tag">CI/CD</span></div></div>
-      </div>
-
-      <div class="card cert">
-        <div><strong>AWS Certified Solutions Architect — Associate</strong><span>Amazon Web Services</span></div>
-        <a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/7fa910c86ca8478da6ce8cec4d1af981" target="_blank" rel="noopener noreferrer">Verify credential ↗</a>
-      </div>
-    </section>
-
-    <section class="container reveal" id="contact">
-      <div class="card contact-panel">
+      <article class="timeline-entry">
+        <p class="when">Aug 2023 – Aug 2025</p>
         <div>
-          <h2>Contact</h2>
+          <h3>Software Engineer</h3>
+          <p class="place">Brane Enterprises · Hyderabad, India</p>
+          <p>
+            I built an enterprise AI agent that reduced internal status meetings
+            by 50%, led an eight-person team delivering a $250K fintech onboarding
+            service on AWS EKS, and contributed Python and JavaScript tooling to a
+            company-wide COBOL-to-Java modernization initiative.
+          </p>
         </div>
-        <div class="contact-actions">
-          <a class="button primary" href="mailto:kotamraj@usc.edu">kotamraj@usc.edu</a>
-          <a class="button" href="https://www.linkedin.com/in/kkrishnakarthik" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="button" href="https://github.com/karthik05k9" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </div>
+      </article>
+    </section>
+
+    <section id="projects" class="content-section projects-section">
+      <div class="intro-column">
+        <h2>Projects</h2>
+        <p class="section-lede">A selection of systems I have built and contributed to.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project" id="mara">
+          <video class="project-media" src="assets/projects/mara-tour.mp4" autoplay muted loop playsinline preload="metadata" title="MARA research workspace walkthrough"></video>
+          <div class="project-index">01</div>
+          <h3>MARA</h3>
+          <p class="project-subtitle">Multi-Agent Research Intelligence Platform</p>
+          <p>
+            A full-stack research platform that retrieves from arXiv, IEEE
+            Xplore, GitHub, Hugging Face, and other sources. Six specialized
+            agents coordinate research through a modular architecture with MCP
+            and interchangeable model providers.
+          </p>
+          <p class="technology">React, TypeScript, Node.js, RAG, MCP</p>
+          <p class="project-links">
+            <a href="https://github.com/karthik05k9/MARA-Multi-Agent-Research-Intelligence-Platform" target="_blank" rel="noopener noreferrer">View code</a>
+          </p>
+        </article>
+
+        <article class="project">
+          <img class="project-media" src="assets/projects/mockpad-demo.gif" loading="lazy" alt="MockPad collaborative interview room demonstration">
+          <div class="project-index">02</div>
+          <h3>MockPad</h3>
+          <p class="project-subtitle">Shared Code Editor</p>
+          <p>
+            A collaborative editor built around Yjs CRDTs and a custom WebSocket
+            layer for more than 50 simultaneous clients. Code, audio, and captions
+            are recorded as an event-sourced timeline for session replay.
+          </p>
+          <p class="technology">React, Node.js, Yjs, WebSockets, MongoDB</p>
+          <p class="project-links">
+            <a href="https://mockpad-kappa.vercel.app/" target="_blank" rel="noopener noreferrer">Live site</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://github.com/RDX-Rajat-Savdekar/mockpad" target="_blank" rel="noopener noreferrer">View code</a>
+          </p>
+        </article>
+
+        <article class="project">
+          <div class="project-index">03</div>
+          <h3>DevStack</h3>
+          <p class="project-subtitle">Developer Infrastructure Platform</p>
+          <p>
+            A self-hostable platform for feature flags, workflow orchestration,
+            observability, authentication, analytics, and error tracking. Its
+            event-sourced engine resumes workflows safely from history.
+          </p>
+          <p class="technology">Next.js, Node.js, PostgreSQL, Redis, Docker</p>
+          <p class="project-links">
+            <a href="https://github.com/RDX-Rajat-Savdekar/DevStack" target="_blank" rel="noopener noreferrer">View code</a>
+          </p>
+        </article>
+
+        <article class="project">
+          <video class="project-media" src="assets/projects/celestia-loop.mp4" autoplay muted loop playsinline preload="metadata" title="Celestia virtual reality stargazing demonstration"></video>
+          <div class="project-index">04</div>
+          <h3>Celestia</h3>
+          <p class="project-subtitle">Meta Quest VR Stargazing</p>
+          <p>
+            A VR astronomy explorer grounding an LLM with real-time orbital data
+            across more than 10,000 celestial bodies while sustaining 90 FPS for
+            six-degree-of-freedom planetary models.
+          </p>
+          <p class="technology">Unity, C#, Meta Quest, LLMs</p>
+          <p class="project-links">
+            <a href="https://www.youtube.com/watch?v=D05QMqR-XI0&t=12s" target="_blank" rel="noopener noreferrer">Watch demo</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://github.com/RDX-Rajat-Savdekar/VR-Celestia/tree/main" target="_blank" rel="noopener noreferrer">View code</a>
+          </p>
+        </article>
+
+        <article class="project">
+          <img class="project-media" src="assets/projects/stitch-preview.gif" loading="lazy" alt="Stitch diagnosing a continuous integration failure and preparing a patch">
+          <div class="project-index">05</div>
+          <h3>Stitch</h3>
+          <p class="project-subtitle">Autonomous CI Repair Agent</p>
+          <p>
+            A webhook-triggered agent that reads failing GitHub Actions logs,
+            diagnoses the root cause, and opens a validated fix pull request
+            under branch-aware trust rules.
+          </p>
+          <p class="technology">GitHub Actions, GitHub API, AI agents</p>
+          <p class="project-links">
+            <a href="https://github.com/RDX-Rajat-Savdekar/openai_build_week" target="_blank" rel="noopener noreferrer">View code</a>
+          </p>
+        </article>
+
+        <article class="project">
+          <img class="project-media" src="assets/projects/emojicode-preview.gif" loading="lazy" alt="EmojiCode comment-based cipher game demonstration">
+          <div class="project-index">06</div>
+          <h3>EmojiCode</h3>
+          <p class="project-subtitle">Comment-Native Cipher Game</p>
+          <p>
+            A Reddit game with emoji-based puzzles, Levenshtein fuzzy matching,
+            a fail-closed moderation classifier, and Redis-backed leaderboards.
+          </p>
+          <p class="technology">TypeScript, Devvit, Phaser, Redis</p>
+          <p class="project-links">
+            <a href="https://developers.reddit.com/apps/emojicode" target="_blank" rel="noopener noreferrer">Live game</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://github.com/Khushalsarode/EmojiCode" target="_blank" rel="noopener noreferrer">View code</a>
+          </p>
+        </article>
+
+        <article class="project">
+          <img class="project-media" src="assets/projects/uav-av-coordination.png" loading="lazy" alt="Illustration of UAV sensing, route prediction, pursuit, and blocker coordination in a simulated road network">
+          <div class="project-index">07</div>
+          <h3>UAV–AV Safety Corridor</h3>
+          <p class="project-subtitle">Risk-Aware Coordination Research System · Fall 2026</p>
+          <p>
+            A deterministic SUMO research system that converts delayed and noisy
+            UAV observations into route predictions, pursuit commands, and
+            temporary blocker assignments. Its final 240-run campaign recorded
+            zero collisions and an observed catch-rate increase from 80.0% to
+            92.5% for prediction-enabled policies in the tested corridor.
+          </p>
+          <p class="technology">Python, SUMO, TraCI, route prediction, STL</p>
+          <p class="project-links">
+            <a href="https://github.com/karthik05k9/UAV-AV-Coordinated-Safety-Corridor-ACPS-Course-Project-" target="_blank" rel="noopener noreferrer">View code</a>
+          </p>
+        </article>
       </div>
     </section>
+
+    <section id="school" class="content-section intro-column">
+      <h2>School</h2>
+
+      <article class="timeline-entry">
+        <p class="when">Jan 2026 – Dec 2027</p>
+        <div>
+          <h3>MS in Computer Science</h3>
+          <p class="place">University of Southern California · Los Angeles · GPA 3.8</p>
+          <p>Analysis of Algorithms, Machine Learning, Information Retrieval, and Natural Language Processing.</p>
+        </div>
+      </article>
+
+      <article class="timeline-entry">
+        <p class="when">Aug 2019 – May 2023</p>
+        <div>
+          <h3>B.Tech. in Computer Science and Engineering</h3>
+          <p class="place">Jawaharlal Nehru Technological University · Hyderabad · GPA 3.6</p>
+          <p>Computer Networks, Data Structures, Software Engineering, and Deep Learning.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="skills" class="content-section intro-column">
+      <h2>Skills</h2>
+      <div class="skill-list">
+        <p><strong>Languages</strong> Java, Python, C++, C#, TypeScript, JavaScript, and SQL</p>
+        <p><strong>Backend &amp; AI</strong> Node.js, FastAPI, Express, LangGraph, RAG, PyTorch, FAISS, and MCP</p>
+        <p><strong>Data &amp; infrastructure</strong> PostgreSQL, MySQL, MongoDB, DynamoDB, AWS, Docker, Linux, and CI/CD</p>
+      </div>
+      <p class="certification">
+        AWS Certified Solutions Architect — Associate ·
+        <a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/7fa910c86ca8478da6ce8cec4d1af981" target="_blank" rel="noopener noreferrer">verify</a>
+      </p>
+    </section>
+
+    <section id="contact" class="content-section intro-column closing">
+      <h2>Let’s talk.</h2>
+      <p>
+        The easiest way to reach me is at
+        <a href="mailto:kotamraj@usc.edu">kotamraj@usc.edu</a>.
+      </p>
+    </section>
+
+    <footer class="intro-column">
+      <p>© <span id="year"></span> Krishna Karthik Kotamraju · Los Angeles, California</p>
+    </footer>
   </main>
 
-  <footer class="container">
-    <div class="footer-row">
-      <span>© <span id="year"></span> Krishna Karthik Kotamraju</span>
-      <span>Los Angeles, California</span>
-    </div>
-  </footer>
-
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-
-    const observer = new IntersectionObserver(
-      entries => entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          observer.unobserve(entry.target);
-        }
-      }),
-      { threshold: 0.08 }
-    );
-
-    document.querySelectorAll(".reveal").forEach(element => observer.observe(element));
-  </script>
+  <script src="site.js"></script>
 </body>
 </html>
