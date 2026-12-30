@@ -62,11 +62,18 @@ main {
 
 .intro-column { width: min(100%, var(--reading-width)); }
 
+.site-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 36px;
+  margin-bottom: 28px;
+}
+
 .profile {
   display: flex;
   align-items: center;
   gap: 24px;
-  margin-bottom: 24px;
 }
 
 .profile > div {
@@ -74,11 +81,14 @@ main {
 }
 
 .portrait {
-  width: 152px;
-  height: 152px;
-  flex: 0 0 152px;
-  border: 1px solid #aaa092;
+  width: 132px;
+  height: 132px;
+  flex: 0 0 132px;
+  border: 5px solid var(--paper);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--line);
   object-fit: cover;
+  object-position: center 28%;
 }
 
 h1,
@@ -108,6 +118,14 @@ h1 {
   font-size: 1.08rem;
 }
 
+.introduction .availability {
+  margin-top: 22px;
+  padding-left: 16px;
+  border-left: 2px solid var(--line);
+  color: var(--muted);
+  font-size: 0.96rem;
+}
+
 .contact-line {
   display: flex;
   align-items: baseline;
@@ -134,7 +152,23 @@ h1 {
 }
 
 .external-links { margin-top: 8px; }
-.section-nav { margin-top: 24px; }
+
+.section-nav {
+  flex: none;
+  margin-top: 10px;
+  gap: 10px 18px;
+}
+
+.section-nav a {
+  color: var(--muted);
+  font-size: 0.88rem;
+  text-decoration: none;
+}
+
+.section-nav a:hover,
+.section-nav a:focus-visible {
+  color: var(--accent);
+}
 
 .content-section {
   margin-top: 48px;
@@ -268,6 +302,16 @@ footer {
   font-size: 0.8rem;
 }
 
+@media (max-width: 980px) {
+  .site-header {
+    display: block;
+  }
+
+  .section-nav {
+    margin-top: 22px;
+  }
+}
+
 @media (max-width: 720px) {
   body { font-size: 16px; }
 
@@ -282,9 +326,10 @@ footer {
   }
 
   .portrait {
-    width: 92px;
-    height: 92px;
-    flex-basis: 92px;
+    width: 82px;
+    height: 82px;
+    flex-basis: 82px;
+    border-width: 3px;
   }
 
   h1 { font-size: clamp(1.75rem, 8vw, 2.3rem); }
